@@ -173,7 +173,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: hamarshehmhmd/pubready@v0.1.0
+      - uses: hamarshehmhmd/pubready@v0.1.1
         # with:
         #   args: --strict
         #   fail: "false"
