@@ -1,4 +1,4 @@
-name: pubready
+name: pubready - npm trusted publishing preflight
 description: Preflight for npm trusted publishing (OIDC). Fails before `npm publish` would, with the reason and the fix.
 author: Mohammad Hamarsheh
 branding:
